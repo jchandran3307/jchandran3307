@@ -2,8 +2,7 @@
 
  <div align="center">
 
- <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:12002F,35:5B247A,65 :F15BB5,100 :FF9E00&text=JEYA%20CHANDRAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%2001%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving &height=220 &color=0:12002F,35:5B247A,65 :F15BB5,100 :FF9E00 &text=JEYA%20CHANDRAN &fontSize=48 &fontColor=FFFFFF &fontAlignY=38 &desc=PLAYER%2001%20%7C%20SOFTWARE%20DEVELOPER &descSize=15 &descAlignY=58 &animation=fadeIn)" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:12002F,35:5B247A,65:F15BB5,100:FF9E00&text=JEYA%20CHANDRAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%2001%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
  <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=3000&pause=1000&color=FFB703&center=true&vCenter=true&width=650&height=50&lines=WELCOME+TO+MY+WORLD;LOADING+PLAYER+01...;MISSION+STARTED;BUILDING+MY+OWN+LEGACY](https://readme-typing-svg.demolab.com?font=Press+Start+2P &size=11 &duration=3000 &pause=1000 &color=FFB703 &center=true &vCenter=true &width=650 &height=50 &lines=WELCOME+TO+MY+WORLD;LOADING+PLAYER+01...;MISSION+STARTED;BUILDING+MY+OWN+LEGACY)" />
 
  <br/>
