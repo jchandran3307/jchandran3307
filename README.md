@@ -1,207 +1,146 @@
-<!-- ===================================================== -->
-<!--                    HEADER                             -->
-<!-- ===================================================== -->
+````md
+<!--
+    J E Y A   C H A N D R A N
+    PLAYER 01 | DEVELOPER
+    WELCOME TO MY WORLD
+-->
 
-<h1 align="center">Jaya Suriya S.</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Computer Science & Engineering Student · Software Developer · AI/ML Enthusiast</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:7B2CBF,75:FF4D6D,100:FF9E00&height=200&section=header&text=JEYA%20CHANDRAN&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=PLAYER%2001%20%7C%20DEVELOPER%20%7C%20CREATOR&descAlignY=60&descSize=14" width="100%"/>
 
-<p align="center">
-  Building practical software at the intersection of <strong>web</strong>, <strong>mobile</strong>, and <strong>AI</strong>.
-</p>
+### ★ WELCOME TO MY WORLD ★
 
-<p align="center">
-  <a href="https://github.com/Jayasuriya-ENGINEER">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/jayasuriya-s-39302b2b6">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/U5I3jmi72N">
-    <img src="https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="mailto:jayasuriya77721@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+`[ PLAYER 01 ]` ` [ MISSION: BUILD SOMETHING GREAT ]`
 
----
-
-## About
-
-I'm a Computer Science & Engineering student at **MIT Campus, Anna University**, graduating in 2027.
-
-My interests span software engineering and applied AI, with a focus on building products rather than only experimenting with technologies.
-
-- Full-stack web development with **React, Node.js, Express and MongoDB**
-- Mobile application development with **React Native / Expo**
-- Machine Learning and Deep Learning
-- AI-powered applications and intelligent workflows
-- UI/UX and product-oriented development
-- Problem solving and software engineering fundamentals
-
-Currently focused on strengthening my foundations in **DSA, DBMS, OOP, system design and AI/ML** while building practical projects.
-
----
-
-## Tech Stack
-
-### Languages
-
-`C` `C++` `Java` `Python` `JavaScript` `SQL`
-
-### Web & Application Development
-
-`React` `Node.js` `Express.js` `MongoDB` `React Native` `Expo`
-
-### AI / Machine Learning
-
-`Python` `Machine Learning` `Deep Learning` `Transformers` `PatchTST`
-
-### Tools
-
-`Git` `GitHub` `Figma` `Canva` `Blender` `Oracle`
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FABD2F&center=true&vCenter=true&width=500&lines=%23+Selected+Projects;%23+Featured+Work;%23+Things+I've+Built" alt="Selected Projects Typist" />
-</p>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-
-  <!-- Project 1 -->
-  <div style="background-color: #282828; border: 1px solid #3c3836; border-left: 4px solid #FABD2F; padding: 18px 20px; border-radius: 8px; margin-bottom: 16px;">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 8px;">
-      <h3 style="color: #EBDBB2; margin: 0; font-size: 1.15rem; font-weight: 600;">Sleep Apnea Severity Profiling</h3>
-      <div>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/PatchTST-FABD2F?style=flat-square&logoColor=282828" />
-      </div>
-    </div>
-    <p style="color: #A89984; font-size: 0.9rem; margin: 0 0 10px 0;">AI-driven ECG time-series analysis for automated sleep apnea severity detection and reporting.</p>
-    <ul style="color: #EBDBB2; font-size: 0.88rem; line-height: 1.5; margin: 0; padding-left: 18px;">
-      <li>Preprocessed PhysioNet ECG database into 30s window segmentations with extracted HRV features.</li>
-      <li>Implemented PatchTST transformer modeling with subject-aware training and automated evaluation.</li>
-    </ul>
-  </div>
-
-  <!-- Project 2 -->
-  <div style="background-color: #282828; border: 1px solid #3c3836; border-left: 4px solid #FABD2F; padding: 18px 20px; border-radius: 8px; margin-bottom: 16px;">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 8px;">
-      <h3 style="color: #EBDBB2; margin: 0; font-size: 1.15rem; font-weight: 600;">Mindful — Browsing Awareness</h3>
-      <div>
-        <img src="https://img.shields.io/badge/Edge_Extension-0078D4?style=flat-square&logo=microsoftedge&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/IndexedDB-FABD2F?style=flat-square" />
-      </div>
-    </div>
-    <p style="color: #A89984; font-size: 0.9rem; margin: 0 0 10px 0;">Privacy-first browser extension published on the Microsoft Add-ons Store tracking habits and data usage locally.</p>
-    <ul style="color: #EBDBB2; font-size: 0.88rem; line-height: 1.5; margin: 0; padding-left: 18px;">
-      <li>Monitors site duration & estimated data consumption locally with automated session cleanup.</li>
-    </ul>
-  </div>
-
-  <!-- Project 3 -->
-  <div style="background-color: #282828; border: 1px solid #3c3836; border-left: 4px solid #FABD2F; padding: 18px 20px; border-radius: 8px; margin-bottom: 16px;">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 8px;">
-      <h3 style="color: #EBDBB2; margin: 0; font-size: 1.15rem; font-weight: 600;">Eco IndiaMart</h3>
-      <div>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      </div>
-    </div>
-    <p style="color: #A89984; font-size: 0.9rem; margin: 0 0 10px 0;">A MERN-stack sustainability platform combining circular economy principles (Reuse · Reduce · Recycle) with e-commerce discovery.</p>
-  </div>
-
-  <!-- Project 4 -->
-  <div style="background-color: #282828; border: 1px solid #3c3836; border-left: 4px solid #FABD2F; padding: 18px 20px; border-radius: 8px;">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 8px;">
-      <h3 style="color: #EBDBB2; margin: 0; font-size: 1.15rem; font-weight: 600;">WeeklyMirror</h3>
-      <div>
-        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-      </div>
-    </div>
-    <p style="color: #A89984; font-size: 0.9rem; margin: 0 0 10px 0;">Mobile reflection app for memory organization, streak tracking, Supabase auth, and cloud uploads.</p>
-  </div>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=FF9E00&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!;I+BUILD+THINGS+THAT+MATTER.;CODE.+CREATE.+REPEAT.;WELCOME+TO+MY+PROFILE." />
 
 </div>
 
-## Experience & Activities
+---
 
-### Web Development Intern
-![](https://img.shields.io/badge/The_Haven_Store-3_Months-FABD2F?style=for-the-badge&labelColor=282828&logo=codefactor&logoColor=FABD2F)
+## 🎮 PLAYER PROFILE
 
-- Engineered and delivered the full e-commerce web platform for [thehavenstore.in](https://thehavenstore.in).
-- Built responsive UI components and integrated core web features to optimize storefront performance.
+```text
+╔══════════════════════════════════════╗
+║           PLAYER INFORMATION         ║
+╠══════════════════════════════════════╣
+║ NAME       : Jeya Chandran            ║
+║ ROLE       : Developer / Creator      ║
+║ CLASS      : Computer Science         ║
+║ STATUS     : Building the future      ║
+║ LOCATION   : Chennai, India           ║
+║ EDUCATION  : B.E. (2024 - 2028)       ║
+╚══════════════════════════════════════╝
+````
+
+I'm a Computer Science student who loves turning ideas into real-world projects.
+
+I enjoy building desktop applications, experimenting with AI, developing useful tools, and creating products that people can actually use.
+
+**My philosophy:** Don't just consume technology. Build it.
 
 ---
 
-### Creative Co-Lead
-![](https://img.shields.io/badge/GDG_on_Campus-MIT-FABD2F?style=for-the-badge&labelColor=282828&logo=google&logoColor=FABD2F)
+## 🕹️ CURRENT MISSIONS
 
-- Directed visual branding, UI/UX designs, and media assets for developer workshops and campus initiatives.
-- Designed promotional materials, event collaterals, and recruitment assets for community growth.
-## Achievements
+| MISSION            | DESCRIPTION                        | STATUS         |
+| ------------------ | ---------------------------------- | -------------- |
+| 🐱 Mochi Companion | A cute desktop pet for Windows     | Released       |
+| 👻 Ghost Switcher  | Smart tab switching Edge extension | Published      |
+| 🌐 AwareNet        | Services marketplace platform      | In Development |
+| 🤖 Jarvis          | AI assistant project               | In Development |
 
-- **GDG on Campus Solution Challenge** — Certificate of Achievement
-- **HCL GUVI Naan Mudhalvan Engineering Hackathon** — State Semi-Finalist
-- **Networking Basics** — Cisco Networking Academy
-- **Canva Guru** — 200+ design projects
-- **NPTEL Mobile Virtual Reality** — 90%
+### MISSION 01 — MOCHI COMPANION
+
+A desktop companion built from scratch using Python and PySide6.
+
+- Custom animated character
+- Desktop interaction and movement
+- Multiple animation states
+- Independent desktop application
+
+[PLAY / GET MOCHI](https://jeyachandran.itch.io/mochi-companion)
+
+### MISSION 02 — GHOST SWITCHER
+
+A Microsoft Edge extension designed for quick and discreet tab switching.
+
+[VIEW EXTENSION](https://microsoftedge.microsoft.com/addons/detail/jfaibaecoleilikcoidafmfjieammcab)
+
+### MISSION 03 — AWARENET
+
+Building a platform that connects everyday users with professionals across multiple industries.
 
 ---
 
-## GitHub Activity
-<p align="center">
-  <!-- GitHub Stats Card -->
-  <img 
-    src="https://github-readme-stats-eight-indol-49.vercel.app/api?username=Jayasuriya-ENGINEER&show_icons=true&hide_border=true&hide_rank=true&theme=gruvbox" 
-    height="165" 
-    alt="GitHub Stats" 
-  />
-  <!-- GitHub Streak Stats Card -->
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Jayasuriya-ENGINEER&hide_border=true&theme=gruvbox" 
-    height="165" 
-    alt="GitHub Streak Stats" 
-  />
-</p>
+## 💻 WEAPON LOADOUT — TECH STACK
 
-<p align="center">
-  <!-- Top Languages Compact Bar Card -->
-  <img 
-    src="https://github-readme-stats-eight-indol-49.vercel.app/api/top-langs/?username=Jayasuriya-ENGINEER&layout=compact&hide_border=true&theme=gruvbox" 
-    height="500" 
-    alt="Top Languages" 
-  />
-</p>
+**LANGUAGES**
 
 
-## Let's Connect
+\
 
-<p align="center">
 
-<a href="mailto:jayasuriya77721@gmail.com">
-  <img src="https://img.shields.io/badge/Email-F4C20D?style=for-the-badge&logo=gmail&logoColor=111111" />
-</a>
+**FRAMEWORKS & TOOLS**
 
-<a href="https://www.linkedin.com/in/jayasuriya-s-39302b2b6">
-  <img src="https://img.shields.io/badge/LinkedIn-F4C20D?style=for-the-badge&logo=linkedin&logoColor=111111" />
-</a>
 
-<a href="https://leetcode.com/u/U5I3jmi72N">
-  <img src="https://img.shields.io/badge/LeetCode-F4C20D?style=for-the-badge&logo=leetcode&logoColor=111111" />
-</a>
 
-</p>
 
-<p align="center">
-  <sub>Building. Learning. Iterating.</sub>
-</p>
+
+\
+
+
+---
+
+## 📊 PLAYER STATISTICS
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=jchandran3307&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=FF9E00&icon_color=FF4D6D&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=jchandran3307\&show_icons=true\&theme=midnight-purple\&hide_border=true\&bg_color=090014\&title_color=FF9E00\&icon_color=FF4D6D\&text_color=FFFFFF)" width="48%"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jchandran3307&layout=compact&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=FF9E00&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=jchandran3307\&layout=compact\&theme=midnight-purple\&hide_border=true\&bg_color=090014\&title_color=FF9E00\&text_color=FFFFFF)" width="48%"/>
+
+\<img src="[https://streak-stats.demolab.com?user=jchandran3307&theme=midnight-purple&hide_border=true&background=090014&ring=FF9E00&fire=FF4D6D&currStreakLabel=FF9E00](https://streak-stats.demolab.com?user=jchandran3307\&theme=midnight-purple\&hide_border=true\&background=090014\&ring=FF9E00\&fire=FF4D6D\&currStreakLabel=FF9E00)" width="65%"/>
+
+\</div>
+
+---
+
+## 🏆 ACHIEVEMENTS UNLOCKED
+
+```text
+[✓] Published my own desktop application
+[✓] Built and published a browser extension
+[✓] Started building independent products
+[✓] Turned ideas into working software
+
+[?] Build a successful indie product
+[?] Reach more developers worldwide
+[?] Create something millions of people use
+```
+
+---
+
+## 🌆 FIND ME IN THE CITY
+
+\<div align="center">
+
+\<a href="[https://github.com/jchandran3307](https://github.com/jchandran3307)">
+\<img src="[https://img.shields.io/badge/GITHUB-090014?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-090014?style=for-the-badge\&logo=github\&logoColor=FFFFFF)"/>
+\</a>
+
+\<a href="[https://linkedin.com/in/jeyachandran-s-103485325/](https://linkedin.com/in/jeyachandran-s-103485325/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-090014?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-090014?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a>
+
+\<a href="[https://jeyachandran.itch.io/mochi-companion](https://jeyachandran.itch.io/mochi-companion)"> \<img src="[https://img.shields.io/badge/ITCH.IO-090014?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C](https://img.shields.io/badge/ITCH.IO-090014?style=for-the-badge\&logo=itchdotio\&logoColor=FA5C5C)"/> \</a>
+
+\<a href="mailto\:sjeyachandru007\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-090014?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-090014?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
+
+\<br/>\<br/>
+
+### "THE WORLD IS YOURS."
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF9E00,50\:FF4D6D,100:090014&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF9E00,50\:FF4D6D,100:090014\&height=120\&section=footer)" width="100%"/>
+
+\</div>
+\`\`\`
