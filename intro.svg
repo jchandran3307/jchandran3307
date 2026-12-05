@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 310" width="100%" role="img" aria-label="Player Information - Jeya Chandran">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D061A" />
+      <stop offset="55%" stop-color="#190B2E" />
+      <stop offset="100%" stop-color="#2B0F3A" />
+    </linearGradient>
+
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#FF2A85" />
+      <stop offset="100%" stop-color="#FFB703" />
+    </linearGradient>
+
+    <linearGradient id="sunsetSun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB703" />
+      <stop offset="45%" stop-color="#FF4D6D" />
+      <stop offset="100%" stop-color="#9B5DE5" />
+    </linearGradient>
+
+    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.08" />
+    </linearGradient>
+
+    
+    <filter id="neonGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="842" height="302" rx="14" />
+    </clipPath>
+  </defs>
+
+  
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="4" width="842" height="302" fill="url(#bgGrad)" />
+
+    
+    <g stroke="#FF2A85" stroke-opacity="0.14" stroke-width="1">
+      <line x1="0" y1="255" x2="850" y2="255" />
+      <line x1="0" y1="275" x2="850" y2="275" />
+      <line x1="0" y1="295" x2="850" y2="295" />
+      <line x1="560" y1="240" x2="500" y2="310" />
+      <line x1="630" y1="240" x2="610" y2="310" />
+      <line x1="700" y1="240" x2="720" y2="310" />
+      <line x1="770" y1="240" x2="830" y2="310" />
+    </g>
+
+    
+    <circle cx="715" cy="148" r="88" fill="url(#sunsetSun)" opacity="0.92" />
+    
+    <rect x="615" y="168" width="200" height="4" fill="#1E0C33" />
+    <rect x="615" y="182" width="200" height="6" fill="#1E0C33" />
+    <rect x="615" y="198" width="200" height="8" fill="#1E0C33" />
+    <rect x="615" y="216" width="200" height="10" fill="#1E0C33" />
+
+    
+    <g fill="#0B0414">
+      <path d="M645,245 Q652,185 642,135 L648,135 Q660,185 654,245 Z" />
+      <path d="M644,137 Q622,125 606,142 Q625,134 644,140 Z" />
+      <path d="M645,135 Q628,112 608,118 Q628,120 644,137 Z" />
+      <path d="M646,135 Q665,112 684,120 Q664,121 647,137 Z" />
+      <path d="M647,137 Q670,128 684,145 Q666,136 647,140 Z" />
+    </g>
+
+    
+    <g fill="#0B0414">
+      <path d="M785,245 Q778,195 788,152 L783,152 Q772,195 777,245 Z" />
+      <path d="M785,153 Q765,142 752,156 Q768,149 785,155 Z" />
+      <path d="M786,151 Q772,132 756,137 Q773,139 785,153 Z" />
+      <path d="M787,151 Q803,132 818,139 Q802,140 787,153 Z" />
+      <path d="M787,153 Q806,145 818,160 Q803,152 787,155 Z" />
+    </g>
+
+    
+    <text x="715" y="42" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#00F5D4" text-anchor="middle" filter="url(#neonGlow)">
+      ★ ★ ★ ★ ★
+    </text>
+    <text x="715" y="274" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="3" fill="#FFB703" text-anchor="middle">
+      VICE EDITION // PLAYER 01
+    </text>
+
+    
+    <rect x="24" y="22" width="555" height="38" rx="6" fill="url(#headerBar)" stroke="#FF2A85" stroke-width="1" stroke-opacity="0.5" />
+    <text x="40" y="46" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="2.5" fill="#FFFFFF">
+      PLAYER INFORMATION
+    </text>
+    <text x="562" y="46" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-weight="bold" font-size="13" fill="#00F5D4" text-anchor="end">
+      [ONLINE]
+    </text>
+
+    
+    <g font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">
+      
+      <text x="36" y="92" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">NAME</text>
+      <text x="165" y="92" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="92" fill="#FFFFFF" font-weight="bold" letter-spacing="1">JEYA CHANDRAN</text>
+
+      
+      <text x="36" y="126" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">CLASS</text>
+      <text x="165" y="126" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="126" fill="#F3E8FF" letter-spacing="0.8">COMPUTER SCIENCE</text>
+
+      
+      <text x="36" y="160" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">ROLE</text>
+      <text x="165" y="160" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="160" fill="#F3E8FF" letter-spacing="0.8">DEVELOPER / CREATOR</text>
+
+      
+      <text x="36" y="194" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">LOCATION</text>
+      <text x="165" y="194" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="194" fill="#F3E8FF" letter-spacing="0.8">CHENNAI, INDIA</text>
+
+      
+      <text x="36" y="228" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">EDUCATION</text>
+      <text x="165" y="228" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="228" fill="#F3E8FF" letter-spacing="0.8">B.E. (2024 - 2028)</text>
+
+      
+      <text x="36" y="262" fill="#00F5D4" font-weight="bold" letter-spacing="1.5">STATUS</text>
+      <text x="165" y="262" fill="#FF2A85" font-weight="bold">:</text>
+      <text x="188" y="262" fill="#FFB703" font-weight="bold" letter-spacing="0.8">TURNING IDEAS INTO PRODUCTS</text>
+    </g>
+
+    
+    <line x1="598" y1="24" x2="598" y2="286" stroke="url(#neonBorder)" stroke-width="1.5" stroke-opacity="0.45" />
+  </g>
+
+  
+  <rect x="4" y="4" width="842" height="302" rx="14" fill="none" stroke="url(#neonBorder)" stroke-width="3" />
+</svg>
