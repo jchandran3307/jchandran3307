@@ -3,13 +3,18 @@
  <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:12002F,35:5B247A,65:F15BB5,100:FF9E00&text=JEYA%20CHANDRAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%2001%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
- <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=3000&pause=1000&color=FFB703&center=true&vCenter=true&width=650&height=50&lines=WELCOME+TO+MY+WORLD;LOADING+PLAYER+01...;MISSION+STARTED;BUILDING+MY+OWN+LEGACY](https://readme-typing-svg.demolab.com?font=Press+Start+2P &size=11 &duration=3000 &pause=1000 &color=FFB703 &center=true &vCenter=true &width=650 &height=50 &lines=WELCOME+TO+MY+WORLD;LOADING+PLAYER+01...;MISSION+STARTED;BUILDING+MY+OWN+LEGACY)" />
+<p align="center">
+  <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=60&duration=3000&pause=1000&color=FFB703&center=true&vCenter=true&repeat=true&width=1000&height=100&lines=WELCOME+TO+MY+WORLD;LOADING+PLAYER+01...;MISSION+STARTED;BUILDING+MY+OWN+LEGACY" alt="Typing SVG" />
+</p>
+</p>
 
  <br/>
 
- <img src="[https://img.shields.io/badge/PLAYER-01-FFB703?style=for-the-badge&labelColor=151515](https://img.shields.io/badge/PLAYER-01-FFB703?style=for-the-badge &labelColor=151515)" />
- <img src="[https://img.shields.io/badge/LEVEL-LEARNING-FF4D6D?style=for-the-badge&labelColor=151515](https://img.shields.io/badge/LEVEL-LEARNING-FF4D6D?style=for-the-badge &labelColor=151515)" />
- <img src="[https://img.shields.io/badge/STATUS-BUILDING-8A2BE2?style=for-the-badge&labelColor=151515](https://img.shields.io/badge/STATUS-BUILDING-8A2BE2?style=for-the-badge &labelColor=151515)" />
+<img src="https://img.shields.io/badge/PLAYER-01-FFB703?style=for-the-badge&labelColor=151515" alt="PLAYER 01" />
+
+<img src="https://img.shields.io/badge/LEVEL-LEARNING-FF4D6D?style=for-the-badge&labelColor=151515" alt="LEVEL LEARNING" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-8A2BE2?style=for-the-badge&labelColor=151515" alt="STATUS BUILDING" />
 
  <br/> <br/>
 
@@ -57,13 +62,23 @@ I enjoy working across desktop applications, mobile development, browser extensi
 
 ### PROGRAMMING LANGUAGES
 
- <img src="[https://skillicons.dev/icons?i=python,js,c&theme=dark](https://skillicons.dev/icons?i=python,js,c &theme=dark)" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c&theme=dark" alt="My Skills: Python, JavaScript, C" />
+</p>
+
+<div align="center">
 
 ### DEVELOPMENT TOOLS
 
- <img src="[https://skillicons.dev/icons?i=react,nodejs,expo,supabase,qt,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=react,nodejs,expo,supabase,qt,git,github,vscode &theme=dark)" />
+<img src="./devtools-pixel.svg" alt="Development Tools: React, Node.js, Supabase, Qt, Git, GitHub, VS Code" />
 
- </div>
+</div><div align="center">
+
+### DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,expo,supabase,qt,git,github,vscode&theme=dark" alt="Development Tools: React, Node.js, Expo, Supabase, Qt, Git, GitHub, VS Code" />
+
+</div>
 
 ---
 
@@ -71,7 +86,7 @@ I enjoy working across desktop applications, mobile development, browser extensi
 
  <p align="center">  <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2500&pause=1000&color=FFB703&center=true&vCenter=true&width=500&height=45&lines=SELECT+YOUR+MISSION;MISSION+ACCEPTED;BUILDING+THE+FUTURE](https://readme-typing-svg.demolab.com?font=Press+Start+2P &size=12 &duration=2500 &pause=1000 &color=FFB703 &center=true &vCenter=true &width=500 &height=45 &lines=SELECT+YOUR+MISSION;MISSION+ACCEPTED;BUILDING+THE+FUTURE)" />  </p>
 
-###  <img src="[https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square&labelColor=151515](https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square &labelColor=151515)" /> Mochi Companion
+<img src="[https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square&labelColor=151515](https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square &labelColor=151515)" /> Mochi Companion
 
  <div align="center">  <img src="[https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square &logo=python &logoColor=white)"/>  <img src="[https://img.shields.io/badge/PYSIDE6-41CD52?style=flat-square&logo=qt&logoColor=white](https://img.shields.io/badge/PYSIDE6-41CD52?style=flat-square &logo=qt &logoColor=white)"/>  <img src="[https://img.shields.io/badge/DESKTOP_APP-8A2BE2?style=flat-square](https://img.shields.io/badge/DESKTOP_APP-8A2BE2?style=flat-square)"/>  </div>
 
