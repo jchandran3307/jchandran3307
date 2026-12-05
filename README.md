@@ -26,33 +26,9 @@
 
 ---
 
-## `01` — PLAYER PROFILE
-
-```text
-╔════════════════════════════════════════════╗
-║              PLAYER INFORMATION            ║
-╠════════════════════════════════════════════╣
-║                                            ║
-║  NAME       : JEYA CHANDRAN                ║
-║  CLASS      : COMPUTER SCIENCE             ║
-║  ROLE       : DEVELOPER / CREATOR          ║
-║  LOCATION   : CHENNAI, INDIA               ║
-║  EDUCATION  : B.E. (2024 - 2028)           ║
-║  STATUS     : TURNING IDEAS INTO PRODUCTS  ║
-║                                            ║
-╚════════════════════════════════════════════╝
-```
-
-I'm a Computer Science student passionate about building software, experimenting with AI, and turning creative ideas into real products.
-
-I enjoy working across desktop applications, mobile development, browser extensions, and AI-powered tools.
-
-- Building independent software products.
-- Exploring AI and automation.
-- Learning through real-world projects.
-- Creating, launching, and improving products.
-
-**My mindset:** Don't just play the game. Build it.
+<p align="center">
+  <img src="./intro.svg" width="100%" alt="01 — Player Profile: Jeya Chandran" />
+</p>
 
 ---
 
@@ -70,13 +46,7 @@ I enjoy working across desktop applications, mobile development, browser extensi
 
 ### DEVELOPMENT TOOLS
 
-<img src="./devtools-pixel.svg" alt="Development Tools: React, Node.js, Supabase, Qt, Git, GitHub, VS Code" />
-
-</div><div align="center">
-
-### DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,expo,supabase,qt,git,github,vscode&theme=dark" alt="Development Tools: React, Node.js, Expo, Supabase, Qt, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,supabase,qt,git,github,vscode&theme=dark" alt="Development Tools: React, Node.js, Expo, Supabase, Qt, Git, GitHub, VS Code" />
 
 </div>
 
@@ -86,24 +56,43 @@ I enjoy working across desktop applications, mobile development, browser extensi
 
  <p align="center">  <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2500&pause=1000&color=FFB703&center=true&vCenter=true&width=500&height=45&lines=SELECT+YOUR+MISSION;MISSION+ACCEPTED;BUILDING+THE+FUTURE](https://readme-typing-svg.demolab.com?font=Press+Start+2P &size=12 &duration=2500 &pause=1000 &color=FFB703 &center=true &vCenter=true &width=500 &height=45 &lines=SELECT+YOUR+MISSION;MISSION+ACCEPTED;BUILDING+THE+FUTURE)" />  </p>
 
-<img src="[https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square&labelColor=151515](https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square &labelColor=151515)" /> Mochi Companion
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/MISSION-01-FFB703?style=flat-square&labelColor=151515" alt="MISSION 01" />
+        <strong> Mochi Companion</strong>
+      </p>
 
- <div align="center">  <img src="[https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square &logo=python &logoColor=white)"/>  <img src="[https://img.shields.io/badge/PYSIDE6-41CD52?style=flat-square&logo=qt&logoColor=white](https://img.shields.io/badge/PYSIDE6-41CD52?style=flat-square &logo=qt &logoColor=white)"/>  <img src="[https://img.shields.io/badge/DESKTOP_APP-8A2BE2?style=flat-square](https://img.shields.io/badge/DESKTOP_APP-8A2BE2?style=flat-square)"/>  </div>
+      <p>
+        <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PYSIDE6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
+        <img src="https://img.shields.io/badge/DESKTOP_APP-8A2BE2?style=flat-square" alt="Desktop App" />
+      </p>
 
-A cute animated desktop companion built from scratch. My first independent software product.
+      <p>A cute animated desktop companion built from scratch. My first independent software product.</p>
 
-- Custom character and sprite animations.
-- Desktop movement and interaction.
-- Independent Windows desktop application.
-- Designed, developed, and published independently.
+      <ul>
+        <li>Custom character and sprite animations.</li>
+        <li>Desktop movement and interaction.</li>
+        <li>Independent Windows desktop application.</li>
+        <li>Designed, developed, and published independently.</li>
+      </ul>
 
- <div align="center">
+      <p>
+        <a href="https://jeyachandran.itch.io/mochi-companion">
+          <img src="https://img.shields.io/badge/PLAY%20MOCHI-FF4D6D?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Mochi" />
+        </a>
+      </p>
+    </td>
 
- <a href="[https://jeyachandran.itch.io/mochi-companion](https://jeyachandran.itch.io/mochi-companion)">
- <img src="[https://img.shields.io/badge/PLAY%20MOCHI-FF4D6D?style=for-the-badge&logo=itchdotio&logoColor=white](https://img.shields.io/badge/PLAY%20MOCHI-FF4D6D?style=for-the-badge &logo=itchdotio &logoColor=white)"/>
- </a>
-
- </div>
+    <td width="38%" align="center" valign="middle">
+      <a href="https://jeyachandran.itch.io/mochi-companion">
+        <img src="./mm.png" alt="Mochi Companion Preview" width="260" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
